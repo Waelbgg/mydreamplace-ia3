@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review payment details for your myDreamPlace stay.">
+  <title>Payment — myDreamPlace</title>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page-shell">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>myDreamPlace</span></a><nav class="main-nav" aria-label="Main navigation"><a class="nav-link" href="../index.html">Home</a><a class="nav-link" href="search.html">Discover</a><a class="nav-link" href="my-trips.html">My trips</a></nav><div class="header-actions"><a class="sign-in-link" href="sign-in.html">Sign in</a><a class="button button-small" href="register.html">Register</a></div></div></header>
+  <main class="page-main" id="main-content"><div class="page-container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="search.html">Search stays</a><span aria-hidden="true">/</span><a data-detail-link href="product-detail.html">Hotel details</a><span aria-hidden="true">/</span><span>Payment</span></nav>
+    <header class="page-header"><p class="eyebrow">Complete your booking</p><h1 class="page-heading">Payment and review</h1><p class="page-lead">Review your stay and choose a payment method.</p><div class="checkout-progress" aria-label="Checkout progress"><span><b>✓</b> Guest details</span><i aria-hidden="true"></i><span><b>2</b> Payment</span></div></header>
+    <div class="checkout-layout">
+      <section class="page-card" aria-labelledby="payment-title"><h2 class="card-heading" id="payment-title">Payment method</h2>
+        <form class="form-stack" id="payment-form">
+          <fieldset class="filter-group"><legend class="field-label">Choose how to pay</legend><div class="filter-options"><label><input type="radio" name="paymentMethod" value="card" checked> Credit or debit card</label><label><input type="radio" name="paymentMethod" value="paypal"> PayPal</label></div></fieldset>
+          <div class="form-stack" data-card-fields><div class="form-field"><label for="card-name">Name on card</label><input id="card-name" name="cardName" autocomplete="cc-name" placeholder="Name as it appears on the card" required></div><div class="form-field"><label for="card-number">Card number</label><input id="card-number" name="cardNumber" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" minlength="12" maxlength="19" required></div><div class="form-row"><div class="form-field"><label for="expiry">Expiry date</label><input id="expiry" name="expiry" autocomplete="cc-exp" placeholder="MM / YY" required></div><div class="form-field"><label for="security-code">Security code</label><input id="security-code" name="securityCode" inputmode="numeric" autocomplete="cc-csc" placeholder="CVV" minlength="3" maxlength="4" required></div></div></div>
+          <div class="inline-alert" data-paypal-note hidden><span aria-hidden="true">i</span><span>PayPal is shown as a presentation option; no external payment service is connected.</span></div>
+          <fieldset class="filter-group"><legend class="field-label">Billing address</legend><label class="form-check"><input id="same-address" type="checkbox" checked><span>Same as guest details</span></label><div class="form-field" id="billing-fields" hidden><label for="billing-address">Address</label><input id="billing-address" autocomplete="street-address" placeholder="Street and number"><div class="form-row"><input aria-label="City" autocomplete="address-level2" placeholder="City"><input aria-label="Postal code" autocomplete="postal-code" placeholder="Postal code"></div></div></fieldset>
+          <label class="form-check"><input type="checkbox" required><span>I have read and agree to the <a class="inline-link" href="#policies">booking policies</a>.</span></label>
+          <div class="inline-alert"><span aria-hidden="true">i</span><span>Demo checkout only. Card details are not sent, charged or stored.</span></div>
+          <div class="form-actions"><a class="button button-secondary" id="back-to-details" href="checkout-details.html">Back</a><button class="button" type="submit">Confirm demo booking</button></div>
+        </form>
+      </section>
+      <aside class="page-card" aria-labelledby="summary-title"><h2 class="card-heading" id="summary-title">Your booking</h2><div class="summary-hotel"><img data-summary-image src="../imagenes/Popular%20Hotels%203/1%20Lakeside.jpg" alt=""><div><h3 data-summary-name>Lakeside Motel Warefront</h3><p data-summary-location>Australia · Lakeside</p><p data-summary-room>Classic Double Room</p></div></div>
+        <div class="summary-list"><div class="summary-line"><span>Dates</span><strong data-summary-dates>2 nights</strong></div><div class="summary-line"><span data-night-count>2 nights</span><strong data-summary-base>$260</strong></div><div class="summary-line"><span>Taxes and fees</span><strong data-summary-tax>$24</strong></div><div class="summary-line summary-total"><strong>Total</strong><strong data-summary-total>$284</strong></div></div><p class="policy-copy" id="policies">Free cancellation may be available depending on the selected room. Review the property policy before booking.</p>
+      </aside>
+    </div>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>© 2026 myDreamPlace. All rights reserved.</p><a href="../index.html">Back to home</a></div></footer>
+  <script src="../js/checkout-payment.js" defer></script>
+</body>
+</html>

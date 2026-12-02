@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find and book stays for your next trip with myDreamPlace.">
+    <meta name="theme-color" content="#ffffff">
+    <title>myDreamPlace — Find your next stay</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="myDreamPlace home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>myDreamPlace</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link is-active" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="#destinations">Discover</a>
+          <a class="nav-link" href="#inspiration">Activities</a>
+          <a class="nav-link" href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="sign-in-link" href="pages/sign-in.html">Sign in</a>
+          <a class="button button-small" href="pages/register.html">Register</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">A world of stays, just for you</p>
+            <h1 id="hero-title">Enjoy Your Dream Vacation</h1>
+            <p class="hero-description">Plan and book your perfect trip with us.</p>
+          </div>
+
+          <form class="search-panel" action="pages/search.html" method="get" aria-label="Search for a place to stay">
+            <div class="search-field destination-field">
+              <label for="destination">Destination</label>
+              <div class="input-with-icon">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <path d="M20 10.1c0 5.2-8 11.4-8 11.4S4 15.3 4 10.1a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7" />
+                  <circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7" />
+                </svg>
+                <input id="destination" name="destination" type="search" placeholder="Where are you going?" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="search-field">
+              <label for="check-in">Check in</label>
+              <input id="check-in" name="check-in" type="date">
+            </div>
+
+            <div class="search-field">
+              <label for="check-out">Check out</label>
+              <input id="check-out" name="check-out" type="date">
+            </div>
+
+            <div class="search-field guests-field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5+ guests</option>
+              </select>
+            </div>
+
+            <button class="button search-button" type="submit">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8" />
+                <path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Search</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <div class="container notice-wrap">
+        <aside class="travel-notice" aria-label="Travel information">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <p>Check the latest travel restrictions before you travel.</p>
+          <a href="#travel-info">Learn more</a>
+        </aside>
+      </div>
+
+      <section class="section" id="destinations" aria-labelledby="destinations-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Find your next escape</p>
+              <h2 id="destinations-title">Popular destinations</h2>
+            </div>
+            <a class="text-link" href="pages/search.html">View all destinations <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="destination-grid">
+            <a class="destination-card" href="pages/search.html?destination=australia">
+              <img src="imagenes/Paises%202/Australia.jpg" alt="Coastal landscape in Australia" loading="lazy">
+              <span class="destination-shade"></span>
+              <span class="destination-copy"><strong>Australia</strong><span>Discover stays</span></span>
+            </a>
+            <a class="destination-card" href="pages/search.html?destination=japan">
+              <img src="imagenes/Paises%202/Japan.jpg" alt="Travel view in Japan" loading="lazy">
+              <span class="destination-shade"></span>
+              <span class="destination-copy"><strong>Japan</strong><span>Discover stays</span></span>
+            </a>
+            <a class="destination-card" href="pages/search.html?destination=greece">
+              <img src="imagenes/Paises%202/Greece.jpg" alt="Whitewashed buildings in Greece" loading="lazy">
+              <span class="destination-shade"></span>
+              <span class="destination-copy"><strong>Greece</strong><span>Discover stays</span></span>
+            </a>
+            <a class="destination-card" href="pages/search.html?destination=new-zealand">
+              <img src="imagenes/Paises%202/New%20Zealand.jpg" alt="Mountain scenery in New Zealand" loading="lazy">
+              <span class="destination-shade"></span>
+              <span class="destination-copy"><strong>New Zealand</strong><span>Discover stays</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="inspiration" aria-labelledby="inspiration-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">A little inspiration goes a long way</p>
+              <h2 id="inspiration-title">Get inspiration for your next trip</h2>
+            </div>
+            <a class="text-link" href="pages/search.html">Explore more <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="inspiration-grid">
+            <article class="inspiration-card">
+              <a class="image-link" href="pages/search.html" aria-label="Explore a new destination">
+                <img src="imagenes/Inspiration%201/1.jpg" alt="A scenic destination to explore" loading="lazy">
+              </a>
+              <div class="inspiration-copy">
+                <p class="card-label">Explore</p>
+                <h3>Find a place that feels like yours</h3>
+                <p>Make room for new views, new flavours and a stay to remember.</p>
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <a class="image-link" href="pages/search.html" aria-label="Discover a relaxing getaway">
+                <img src="imagenes/Inspiration%201/2.jpg" alt="A quiet place for a relaxing getaway" loading="lazy">
+              </a>
+              <div class="inspiration-copy">
+                <p class="card-label">Unwind</p>
+                <h3>Take time for a slower escape</h3>
+                <p>Choose a cosy base and enjoy every moment of your trip.</p>
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <a class="image-link" href="pages/search.html" aria-label="Plan your next adventure">
+                <img src="imagenes/Inspiration%201/3.jpg" alt="A memorable landscape for your next adventure" loading="lazy">
+              </a>
+              <div class="inspiration-copy">
+                <p class="card-label">Get inspired</p>
+                <h3>Your next adventure starts here</h3>
+                <p>Browse places that make planning the fun part of travelling.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stays" aria-labelledby="stays-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Stay somewhere special</p>
+              <h2 id="stays-title">Popular hotels</h2>
+            </div>
+            <a class="text-link" href="pages/search.html">View all stays <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="hotel-grid">
+            <article class="hotel-card">
+              <a class="hotel-image" href="pages/product-detail.html" aria-label="View Lakeside Motel Warefront">
+                <img src="imagenes/Popular%20Hotels%203/1%20Lakeside.jpg" alt="Lakeside Motel Warefront" loading="lazy">
+                <span class="hotel-badge">Guest favourite</span>
+              </a>
+              <div class="hotel-details">
+                <p class="hotel-location">Australia · Lakeside</p>
+                <h3><a href="pages/product-detail.html">Lakeside Motel Warefront</a></h3>
+                <p class="hotel-rating"><span aria-hidden="true">★</span> <strong>4.5</strong> <span>· 1,200 reviews</span></p>
+                <p class="hotel-price">From <strong>$130</strong> <span>/ night</span></p>
+              </div>
+            </article>
+            <article class="hotel-card">
+              <a class="hotel-image" href="pages/product-detail.html" aria-label="View Relax Resort">
+                <img src="imagenes/Popular%20Hotels%203/2%20Relax%20recce.jpg" alt="Relax Resort surrounded by greenery" loading="lazy">
+              </a>
+              <div class="hotel-details">
+                <p class="hotel-location">Japan · Kyoto</p>
+                <h3><a href="pages/product-detail.html">Relax Resort</a></h3>
+                <p class="hotel-rating"><span aria-hidden="true">★</span> <strong>4.8</strong> <span>· 860 reviews</span></p>
+                <p class="hotel-price">From <strong>$180</strong> <span>/ night</span></p>
+              </div>
+            </article>
+            <article class="hotel-card">
+              <a class="hotel-image" href="pages/product-detail.html" aria-label="View Fireside Hotel">
+                <img src="imagenes/Popular%20Hotels%203/3%20Fireside.jpg" alt="Warm and inviting Fireside Hotel" loading="lazy">
+              </a>
+              <div class="hotel-details">
+                <p class="hotel-location">New Zealand · Queenstown</p>
+                <h3><a href="pages/product-detail.html">Fireside Hotel</a></h3>
+                <p class="hotel-rating"><span aria-hidden="true">★</span> <strong>4.7</strong> <span>· 540 reviews</span></p>
+                <p class="hotel-price">From <strong>$155</strong> <span>/ night</span></p>
+              </div>
+            </article>
+            <article class="hotel-card">
+              <a class="hotel-image" href="pages/product-detail.html" aria-label="View Beachfront Hotel">
+                <img src="imagenes/Popular%20Hotels%203/4%20Beach.jpg" alt="Beachfront Hotel overlooking the coast" loading="lazy">
+              </a>
+              <div class="hotel-details">
+                <p class="hotel-location">Greece · Santorini</p>
+                <h3><a href="pages/product-detail.html">Beachfront Hotel</a></h3>
+                <p class="hotel-rating"><span aria-hidden="true">★</span> <strong>4.6</strong> <span>· 730 reviews</span></p>
+                <p class="hotel-price">From <strong>$205</strong> <span>/ night</span></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="app-section" id="app-download" aria-labelledby="app-title">
+        <div class="container app-panel">
+          <div class="app-copy">
+            <p class="section-kicker">Travel made easy</p>
+            <h2 id="app-title">Your trip, always within reach</h2>
+            <p>Keep your bookings and travel plans together with the myDreamPlace app.</p>
+            <a class="button" href="#app-download">Discover the app</a>
+          </div>
+          <img class="app-image" src="imagenes/Mobile%20AD/AD%20PIC.png" alt="myDreamPlace travel app promotion" loading="lazy">
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="about">
+      <div class="container footer-main">
+        <div class="footer-brand-block">
+          <a class="brand brand-light" href="index.html">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <span>myDreamPlace</span>
+          </a>
+          <p>Find a place to stay and make your next trip one to remember.</p>
+        </div>
+        <div class="footer-column">
+          <h2>Explore</h2>
+          <a href="#destinations">Destinations</a>
+          <a href="#inspiration">Travel inspiration</a>
+          <a href="#stays">Popular hotels</a>
+        </div>
+        <div class="footer-column">
+          <h2>My account</h2>
+          <a href="pages/sign-in.html">Sign in</a>
+          <a href="pages/register.html">Create an account</a>
+          <a href="pages/my-trips.html">My trips</a>
+        </div>
+        <div class="footer-column" id="travel-info">
+          <h2>Help</h2>
+          <a href="#travel-info">Travel information</a>
+          <a href="#about">Contact us</a>
+          <a href="#about">Privacy and terms</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 myDreamPlace. All rights reserved.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enter guest details for your myDreamPlace stay.">
+  <title>Guest details — myDreamPlace</title>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page-shell">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>myDreamPlace</span></a><nav class="main-nav" aria-label="Main navigation"><a class="nav-link" href="../index.html">Home</a><a class="nav-link" href="search.html">Discover</a><a class="nav-link" href="my-trips.html">My trips</a></nav><div class="header-actions"><a class="sign-in-link" href="sign-in.html">Sign in</a><a class="button button-small" href="register.html">Register</a></div></div></header>
+  <main class="page-main" id="main-content"><div class="page-container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="search.html">Search stays</a><span aria-hidden="true">/</span><a data-detail-link href="product-detail.html">Hotel details</a><span aria-hidden="true">/</span><span>Checkout</span></nav>
+    <header class="page-header"><p class="eyebrow">Complete your booking</p><h1 class="page-heading">Your guest details</h1><p class="page-lead">Add the lead guest’s details to continue to payment.</p>
+      <div class="checkout-progress" aria-label="Checkout progress"><span><b>1</b> Guest details</span><i aria-hidden="true"></i><span class="is-pending"><b>2</b> Payment</span></div>
+    </header>
+    <div class="checkout-layout">
+      <section class="page-card" aria-labelledby="guest-title"><h2 class="card-heading" id="guest-title">Who’s staying?</h2>
+        <form class="form-stack" id="guest-form">
+          <div class="form-row"><div class="form-field"><label for="first-name">First name</label><input id="first-name" name="firstName" autocomplete="given-name" placeholder="First name" required></div><div class="form-field"><label for="last-name">Last name</label><input id="last-name" name="lastName" autocomplete="family-name" placeholder="Last name" required></div></div>
+          <div class="form-row"><div class="form-field"><label for="guest-email">Email address</label><input id="guest-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div><div class="form-field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Include country code" required></div></div>
+          <div class="form-row"><div class="form-field"><label for="check-in">Check in</label><input id="check-in" name="checkIn" type="date" required></div><div class="form-field"><label for="check-out">Check out</label><input id="check-out" name="checkOut" type="date" required></div></div>
+          <div class="form-field"><label for="guests">Guests</label><select id="guests" name="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option></select></div>
+          <div class="form-field"><label for="requests">Special requests <span class="form-hint">(optional)</span></label><textarea id="requests" name="requests" placeholder="Add a request for the property"></textarea></div>
+          <label class="form-check"><input type="checkbox" name="updates"><span>Send me occasional travel inspiration and offers.</span></label>
+          <div class="inline-alert"><span aria-hidden="true">i</span><span>This is a prototype. Your details are kept only for this browser session; no booking is sent to a hotel.</span></div>
+          <button class="button button-block" type="submit">Continue to payment</button>
+        </form>
+      </section>
+      <aside class="page-card" aria-labelledby="summary-title"><h2 class="card-heading" id="summary-title">Booking summary</h2>
+        <div class="summary-hotel"><img data-summary-image src="../imagenes/Popular%20Hotels%203/1%20Lakeside.jpg" alt=""><div><h3 data-summary-name>Lakeside Motel Warefront</h3><p data-summary-location>Australia · Lakeside</p><p>★ <span data-summary-rating>4.5</span> · Guest favourite</p></div></div>
+        <div class="summary-list"><div class="summary-line"><span>Room</span><strong data-summary-room>Classic Double Room</strong></div><div class="summary-line"><span>Dates</span><strong data-summary-dates>Choose your dates</strong></div><div class="summary-line"><span data-night-count>2 nights</span><strong data-summary-base>$260</strong></div><div class="summary-line"><span>Taxes and fees</span><strong data-summary-tax>$24</strong></div><div class="summary-line summary-total"><strong>Total</strong><strong data-summary-total>$284</strong></div></div>
+        <p class="policy-copy">You can review the cancellation policy and total before completing your reservation.</p>
+      </aside>
+    </div>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>© 2026 myDreamPlace. All rights reserved.</p><a href="../index.html">Back to home</a></div></footer>
+  <script src="../js/checkout-details.js" defer></script>
+</body>
+</html>

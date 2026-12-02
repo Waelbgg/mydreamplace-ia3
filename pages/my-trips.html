@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review your current and past stays on myDreamPlace.">
+  <title>My trips — myDreamPlace</title>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page-shell">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>myDreamPlace</span></a><nav class="main-nav" aria-label="Main navigation"><a class="nav-link" href="../index.html">Home</a><a class="nav-link" href="search.html">Discover</a><a class="nav-link is-active" href="my-trips.html" aria-current="page">My trips</a></nav><div class="header-actions"><a class="sign-in-link" href="sign-in.html">Sign in</a><a class="button button-small" href="register.html">Register</a></div></div></header>
+  <main class="page-main" id="main-content"><div class="page-container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>My trips</span></nav>
+    <header class="page-header"><p class="eyebrow">Your travel plans</p><h1 class="page-heading">My trips</h1><p class="page-lead">Keep your upcoming stays close and revisit the places you’ve been.</p></header>
+    <div class="inline-alert" style="margin-bottom:1rem"><span aria-hidden="true">i</span><span>Trip examples are included for this static prototype. They are not linked to a real account.</span></div>
+    <div class="trip-tabs" role="tablist" aria-label="Trip history"><button class="trip-tab" id="tab-current" role="tab" type="button" aria-selected="true" aria-controls="panel-current">Current trips <span data-current-count>(1)</span></button><button class="trip-tab" id="tab-past" role="tab" type="button" aria-selected="false" aria-controls="panel-past" tabindex="-1">Past trips (2)</button></div>
+    <section class="trip-panel" id="panel-current" role="tabpanel" aria-labelledby="tab-current">
+      <article class="trip-card" data-current-trip><img data-trip-image src="../imagenes/Popular%20Hotels%203/1%20Lakeside.jpg" alt="Lakeside Motel Warefront"><div class="trip-details"><span class="trip-status">Upcoming stay</span><h2 data-trip-name>Lakeside Motel Warefront</h2><p data-trip-location>Australia · Lakeside</p><p><strong>Dates:</strong> <span data-trip-dates>12 Jun — 15 Jun 2027</span></p><p><strong>Room:</strong> <span data-trip-room>Classic Double Room</span></p><p><strong>Booking reference:</strong> <span data-trip-reference>MDP-248613</span></p><div class="form-actions"><a class="button button-small" href="product-detail.html?id=lakeside-motel-warefront">View stay details</a><a class="inline-link" href="search.html">Find another stay</a></div></div></article>
+    </section>
+    <section class="trip-panel" id="panel-past" role="tabpanel" aria-labelledby="tab-past" hidden>
+      <article class="trip-card"><img src="../imagenes/Popular%20Hotels%203/2%20Relax%20recce.jpg" alt="Relax Resort in Kyoto" loading="lazy"><div class="trip-details"><span class="trip-status" style="color:#566a81;background:#eff2f6">Completed</span><h2>Relax Resort</h2><p>Japan · Kyoto</p><p><strong>Dates:</strong> 8 Mar — 12 Mar 2026</p><p><strong>Room:</strong> Garden View Room</p><div class="form-actions"><a class="button button-secondary button-small" href="product-detail.html?id=relax-resort-kyoto">View stay again</a></div></div></article>
+      <article class="trip-card"><img src="../imagenes/Popular%20Hotels%203/4%20Beach.jpg" alt="Beachfront Hotel in Santorini" loading="lazy"><div class="trip-details"><span class="trip-status" style="color:#566a81;background:#eff2f6">Completed</span><h2>Beachfront Hotel</h2><p>Greece · Santorini</p><p><strong>Dates:</strong> 19 Sep — 23 Sep 2025</p><p><strong>Room:</strong> Sea View Double</p><div class="form-actions"><a class="button button-secondary button-small" href="product-detail.html?id=beachfront-hotel-santorini">View stay again</a></div></div></article>
+    </section>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>© 2026 myDreamPlace. All rights reserved.</p><a href="../index.html">Back to home</a></div></footer>
+  <script src="../js/my-trips.js" defer></script>
+</body>
+</html>

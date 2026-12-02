@@ -1,0 +1,1 @@
+myDreamPlace es una maqueta de una web de reservas de viajes creada con HTML, CSS y JavaScript. Incluye la página de inicio y las pantallas de acceso, búsqueda, reserva y viajes. Los formularios y pagos son solo de muestra.

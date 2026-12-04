@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore hotel details, rooms and guest reviews on myDreamPlace.">
+  <title>Hotel details — myDreamPlace</title>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page-shell">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>myDreamPlace</span></a><nav class="main-nav" aria-label="Main navigation"><a class="nav-link" href="../index.html">Home</a><a class="nav-link is-active" href="search.html">Discover</a><a class="nav-link" href="my-trips.html">My trips</a></nav><div class="header-actions"><a class="sign-in-link" href="sign-in.html">Sign in</a><a class="button button-small" href="register.html">Register</a></div></div></header>
+  <main class="page-main" id="main-content"><div class="page-container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="search.html">Search stays</a><span aria-hidden="true">/</span><span>Hotel details</span></nav>
+    <div class="detail-layout"><div class="detail-main">
+      <div class="gallery" aria-label="Hotel photo gallery">
+        <a href="../imagenes/lakeside.jpg"><img data-hotel-image="0" src="../imagenes/lakeside.jpg" alt="Waterfront rooms at Lakeside Motel Warefront"></a>
+        <a href="../imagenes/relax.jpg"><img data-hotel-image="1" src="../imagenes/relax.jpg" alt="A relaxing garden at the hotel"></a>
+        <a href="../imagenes/fireside.jpg"><img data-hotel-image="2" src="../imagenes/fireside.jpg" alt="A cosy hotel lounge"></a>
+        <a href="../imagenes/beach.jpg"><img data-hotel-image="3" src="../imagenes/beach.jpg" alt="Scenic view near the hotel"><span class="gallery-count">View all photos</span></a>
+      </div>
+      <div class="detail-title-row"><div><p class="eyebrow" data-hotel-location>Australia · Lakeside</p><h1 data-hotel-name>Lakeside Motel Warefront</h1><p class="detail-location">★ <strong data-hotel-rating>4.5</strong> <span>·</span> <span data-hotel-reviews>1,200 guest reviews</span> <span>·</span> <span>Show on map</span></p></div><a class="button button-secondary" href="#reviews">Read reviews</a></div>
+      <section class="detail-section" aria-labelledby="about-title"><h2 id="about-title">About this stay</h2><p data-hotel-description>Enjoy a calm waterfront escape with bright rooms, thoughtful service and easy access to local cafés and walking paths. Settle in, slow down and make the most of your time away.</p></section>
+      <section class="detail-section" aria-labelledby="amenities-title"><h2 id="amenities-title">What this place offers</h2><ul class="amenities-grid"><li>✓ Free Wi-Fi</li><li>✓ Air conditioning</li><li>✓ Free parking</li><li>✓ Breakfast available</li><li>✓ Waterfront location</li><li>✓ 24-hour reception</li></ul></section>
+      <section class="detail-section" aria-labelledby="map-title"><h2 id="map-title">Where you’ll be</h2><div class="map-placeholder" role="img" aria-label="Map placeholder showing the hotel location"><div><strong data-map-name>Lakeside, Australia</strong><br><span>Map preview</span></div></div><p data-map-copy>Close to the waterfront and local dining.</p></section>
+      <section class="detail-section" id="rooms" aria-labelledby="rooms-title"><h2 id="rooms-title">Choose your room</h2>
+        <article class="room-option"><div><h3>Classic Double Room</h3><p>1 double bed · 2 guests · Free cancellation</p></div><div class="price-block"><span>per night</span><strong data-room-price="standard">$130</strong></div><a class="button button-small" data-reserve-room="standard" href="checkout-details.html?hotel=lakeside-motel-warefront&room=standard">Reserve</a></article>
+        <article class="room-option"><div><h3>Lake View Room</h3><p>1 king bed · 2 guests · Breakfast included</p></div><div class="price-block"><span>per night</span><strong data-room-price="view">$158</strong></div><a class="button button-small" data-reserve-room="view" href="checkout-details.html?hotel=lakeside-motel-warefront&room=view">Reserve</a></article>
+      </section>
+      <section class="detail-section" id="reviews" aria-labelledby="reviews-title"><h2 id="reviews-title">Guest reviews</h2><article class="review-card"><strong>★★★★★ “A lovely stay by the water”</strong><p>“The room was comfortable, the staff were kind and the location made it easy to explore.” — Jamie, stayed recently</p></article><article class="review-card"><strong>★★★★★ “Exactly what we needed”</strong><p>“Quiet, clean and a great base for a few days away.” — Morgan, stayed recently</p></article></section>
+    </div>
+    <aside class="page-card reserve-widget" aria-label="Reserve your stay"><p class="eyebrow">Your stay</p><div class="price-block"><span>Starting from</span><strong><span data-hotel-price>$130</span> <small>/ night</small></strong></div><p class="form-hint">Taxes and fees shown at checkout.</p><div class="form-stack" style="margin-top:1rem"><div class="form-field"><label for="detail-check-in">Check in</label><input id="detail-check-in" type="date"></div><div class="form-field"><label for="detail-check-out">Check out</label><input id="detail-check-out" type="date"></div><div class="form-field"><label for="detail-guests">Guests</label><select id="detail-guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option></select></div><a class="button button-block" data-reserve-room="standard" href="checkout-details.html?hotel=lakeside-motel-warefront&room=standard">Reserve</a></div><p class="form-hint" style="margin-top:.8rem;text-align:center">You won’t be charged yet</p></aside>
+    </div>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>© 2026 myDreamPlace. All rights reserved.</p><a href="../index.html">Back to home</a></div></footer>
+  <script src="../js/product-detail.js" defer></script>
+</body>
+</html>

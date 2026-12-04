@@ -1,0 +1,26 @@
+[
+  {
+    "id": "australia",
+    "name": "Australia",
+    "image": "imagenes/australia.jpg",
+    "propertyCount": 2246
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "image": "imagenes/japan.jpg",
+    "propertyCount": 1278
+  },
+  {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "image": "imagenes/new-zealand.jpg",
+    "propertyCount": 480
+  },
+  {
+    "id": "greece",
+    "name": "Greece",
+    "image": "imagenes/greece.jpg",
+    "propertyCount": 320
+  }
+]

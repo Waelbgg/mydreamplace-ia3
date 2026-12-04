@@ -227,36 +227,30 @@ li:hover {
     display: flex;
     justify-content: space-around;
 }
-.card1{
-    background-image: url(./imagenes/inspiration-1.jpg);
-    background-size: cover;
-    background-position: center;
+.inspiration-card {
     position: relative;
     width: 400px;
+    min-width: 0;
+    flex: 1;
     height: 280px;
     border-radius: 8px;
-    
+    overflow: hidden;
+    background: #374151;
 }
-.card2{
-    background-image: url(./imagenes/inspiration-2.jpg);
-    background-size: cover;
-    background-position: center;
-    position: relative;
-    width: 400px;
-    height: 280px;
-    border-radius: 8px;
-    
+.inspiration-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.55);
 }
-.card3{
-    background-image: url(./imagenes/inspiration-3.jpg);
-    background-size: cover;
-    background-position: center;
-    position: relative;
-    width: 400px;
-    height: 280px;
-    border-radius: 8px;
-    
-}
+.cardsect3 { gap: 16px; }
+.header a, .cardsect2, .cardsect4 a { color: inherit; text-decoration: none; }
+.header .btnLogin { color: white; }
+.btnLogin, .btnReg { display: inline-flex; align-items: center; justify-content: center; }
+.filtrosect1 { max-width: 96%; gap: 8px; padding: 6px; height: auto; }
+.filtrosect1 label { display: grid; height: auto; padding: 4px 8px; font-size: 13px; min-width: 0; }
+.filtrosect1 :is(input, select) { width: 100%; min-width: 0; font: inherit; }
+.btnSearch { border: 0; }
 .cardsect4{
     display: flex;
     justify-content: space-around;

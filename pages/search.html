@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare stays and find the right hotel for your trip.">
+  <title>Search stays — myDreamPlace</title>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="page-shell">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>myDreamPlace</span></a><nav class="main-nav" aria-label="Main navigation"><a class="nav-link" href="../index.html">Home</a><a class="nav-link is-active" href="search.html" aria-current="page">Discover</a><a class="nav-link" href="my-trips.html">My trips</a></nav><div class="header-actions"><a class="sign-in-link" href="sign-in.html">Sign in</a><a class="button button-small" href="register.html">Register</a></div></div></header>
+  <main class="page-main" id="main-content"><div class="page-container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Search stays</span></nav>
+    <header class="page-header"><p class="eyebrow">Find your next stay</p><h1 class="page-heading" id="results-title">Stays for your next trip</h1><p class="page-lead">Compare guest ratings, locations and nightly prices.</p></header>
+    <form class="page-card form-row" action="search.html" method="get" style="margin-bottom:1.2rem;align-items:end">
+      <div class="form-field"><label for="destination">Destination</label><input id="destination" name="destination" type="search" placeholder="Where are you going?" autocomplete="off"></div>
+      <div class="form-field"><label for="search-check-in">Check in</label><input id="search-check-in" name="check-in" type="date"></div>
+      <div class="form-field"><label for="search-check-out">Check out</label><input id="search-check-out" name="check-out" type="date"></div><div class="form-field"><label for="guest-count">Guests</label><select id="guest-count" name="guests"><option value="2">2 guests</option><option value="1">1 guest</option><option value="3">3 guests</option><option value="4">4 guests</option></select></div>
+      <button class="button" type="submit">Update search</button>
+    </form>
+    <div class="search-layout">
+      <aside class="page-card filter-panel" aria-labelledby="filter-title">
+        <div class="result-toolbar"><h2 id="filter-title" class="card-heading" style="margin:0">Filters</h2><button class="text-button" type="button" id="clear-filters">Clear all</button></div>
+        <fieldset class="filter-group"><legend class="field-label">Price per night</legend><div class="range-row"><span>$80</span><input id="price-filter" type="range" min="80" max="300" value="300" aria-label="Maximum price per night"><span id="price-value">$300</span></div></fieldset>
+        <fieldset class="filter-group"><legend class="field-label">Guest rating</legend><div class="filter-options"><label><input type="checkbox" name="rating" value="4" data-rating-filter> 4+ Excellent</label><label><input type="checkbox" name="rating" value="4.5" data-rating-filter> 4.5+ Wonderful</label></div></fieldset>
+        <fieldset class="filter-group"><legend class="field-label">Property type</legend><div class="filter-options"><label><input type="checkbox" name="type" value="hotel" data-type-filter> Hotels</label><label><input type="checkbox" name="type" value="resort" data-type-filter> Resorts</label><label><input type="checkbox" name="type" value="motel" data-type-filter> Motels</label></div></fieldset>
+        <fieldset class="filter-group"><legend class="field-label">Popular filters</legend><div class="filter-options"><label><input type="checkbox" data-cancel-filter> Free cancellation</label><label><input type="checkbox" data-breakfast-filter> Breakfast included</label></div></fieldset>
+      </aside>
+      <section aria-labelledby="results-title">
+        <div class="result-toolbar"><p class="result-count" id="result-count" aria-live="polite">4 stays found</p><label class="field-label" for="sort-results">Sort by <select id="sort-results"><option value="recommended">Recommended</option><option value="price-asc">Price: low to high</option><option value="rating-desc">Guest rating</option></select></label></div>
+        <div id="hotel-results">
+          <article class="hotel-result" data-hotel-card data-price="130" data-rating="4.5" data-type="motel" data-cancel="yes" data-breakfast="yes" data-destination="australia">
+            <a class="hotel-result-image" href="product-detail.html?id=lakeside-motel-warefront" aria-label="View Lakeside Motel Warefront"><img src="../imagenes/lakeside.jpg" alt="Waterfront rooms at Lakeside Motel Warefront" loading="lazy"></a>
+            <div class="hotel-result-content"><div class="hotel-result-meta"><span class="rating-pill">4.5</span><span>Wonderful · 1,200 reviews</span><span>Australia · Lakeside</span></div><h2><a href="product-detail.html?id=lakeside-motel-warefront">Lakeside Motel Warefront</a></h2><p>Wake up by the water in this welcoming stay with spacious rooms and an easygoing atmosphere.</p><div class="hotel-result-bottom"><p class="form-hint">Free cancellation · Breakfast included</p><div class="price-block"><span>1 night, 2 guests</span><strong>$130 <small>/ night</small></strong></div><a class="button button-small" href="product-detail.html?id=lakeside-motel-warefront">See availability</a></div></div>
+          </article>
+          <article class="hotel-result" data-hotel-card data-price="180" data-rating="4.8" data-type="resort" data-cancel="yes" data-breakfast="no" data-destination="japan">
+            <a class="hotel-result-image" href="product-detail.html?id=relax-resort-kyoto" aria-label="View Relax Resort"><img src="../imagenes/relax.jpg" alt="Green garden at Relax Resort" loading="lazy"></a>
+            <div class="hotel-result-content"><div class="hotel-result-meta"><span class="rating-pill">4.8</span><span>Exceptional · 860 reviews</span><span>Japan · Kyoto</span></div><h2><a href="product-detail.html?id=relax-resort-kyoto">Relax Resort</a></h2><p>Find a peaceful base near Kyoto’s historic streets, with thoughtful service and a garden view.</p><div class="hotel-result-bottom"><p class="form-hint">Free cancellation · Garden view</p><div class="price-block"><span>1 night, 2 guests</span><strong>$180 <small>/ night</small></strong></div><a class="button button-small" href="product-detail.html?id=relax-resort-kyoto">See availability</a></div></div>
+          </article>
+          <article class="hotel-result" data-hotel-card data-price="155" data-rating="4.7" data-type="hotel" data-cancel="no" data-breakfast="yes" data-destination="new-zealand">
+            <a class="hotel-result-image" href="product-detail.html?id=fireside-hotel-queenstown" aria-label="View Fireside Hotel"><img src="../imagenes/fireside.jpg" alt="Warm lounge at Fireside Hotel" loading="lazy"></a>
+            <div class="hotel-result-content"><div class="hotel-result-meta"><span class="rating-pill">4.7</span><span>Wonderful · 540 reviews</span><span>New Zealand · Queenstown</span></div><h2><a href="product-detail.html?id=fireside-hotel-queenstown">Fireside Hotel</a></h2><p>Settle in after a day outdoors at this cosy hotel, close to the lake and mountain trails.</p><div class="hotel-result-bottom"><p class="form-hint">Breakfast included · Mountain views</p><div class="price-block"><span>1 night, 2 guests</span><strong>$155 <small>/ night</small></strong></div><a class="button button-small" href="product-detail.html?id=fireside-hotel-queenstown">See availability</a></div></div>
+          </article>
+          <article class="hotel-result" data-hotel-card data-price="205" data-rating="4.6" data-type="hotel" data-cancel="yes" data-breakfast="yes" data-destination="greece">
+            <a class="hotel-result-image" href="product-detail.html?id=beachfront-hotel-santorini" aria-label="View Beachfront Hotel"><img src="../imagenes/beach.jpg" alt="Beachfront Hotel overlooking Santorini coast" loading="lazy"></a>
+            <div class="hotel-result-content"><div class="hotel-result-meta"><span class="rating-pill">4.6</span><span>Wonderful · 730 reviews</span><span>Greece · Santorini</span></div><h2><a href="product-detail.html?id=beachfront-hotel-santorini">Beachfront Hotel</a></h2><p>Make the most of the Aegean coast from a bright room steps away from the water.</p><div class="hotel-result-bottom"><p class="form-hint">Free cancellation · Breakfast included</p><div class="price-block"><span>1 night, 2 guests</span><strong>$205 <small>/ night</small></strong></div><a class="button button-small" href="product-detail.html?id=beachfront-hotel-santorini">See availability</a></div></div>
+          </article>
+        </div>
+        <p class="empty-state" id="no-results" hidden>No stays match these filters. Try changing your selection.</p>
+      </section>
+    </div>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>© 2026 myDreamPlace. All rights reserved.</p><a href="../index.html">Back to home</a></div></footer>
+  <script src="../js/search.js" defer></script>
+</body>
+</html>

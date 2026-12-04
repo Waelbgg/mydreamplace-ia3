@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>myDreamPlace</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -18,17 +18,17 @@
             <div>
                 <nav>
                     <ul>
-                        <li>Home</li>
-                        <li>Discover</li>
-                        <li>Activities</li>
-                        <li>About</li>
-                        <li>Contact</li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/search.html">Discover</a></li>
+                        <li><a href="#offers">Activities</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#about">Contact</a></li>
                     </ul>
                 </nav>
             </div>
             <div>
-                <button class="btnReg">Register</button>
-                <button class="btnLogin">Sign in</button>
+                <a class="btnReg" href="pages/register.html">Register</a>
+                <a class="btnLogin" href="pages/sign-in.html">Sign in</a>
             </div>
         </div>
         
@@ -43,24 +43,13 @@
                     <div class="psect1">
                         <p>Plan and book our perfect trip with expert advice, travel tips, destination, information and inspiration from us</p>
                     </div>
-                    <div class="filtrosect1">
-                        <div class="filtro1">
-                            
-                            <p><span aria-hidden="true">⌖</span> Where are you going?</p> 
-                        </div>
-                        <div class="filtro2">
-                            <p><span aria-hidden="true">▦</span>Check in date</p>
-                        </div>
-                        <div class="filtro2">
-                            <p><span aria-hidden="true">▦</span>Check out date</p>
-                        </div>
-                        <div class="filtro2">
-                            <p><span aria-hidden="true">♙</span>Guests</p>
-                        </div>
-                        <div class="btnSearch">
-                            <p>Search</p>
-                        </div> 
-                    </div>
+                    <form class="filtrosect1" action="pages/search.html" method="get" aria-label="Find a stay">
+                        <label class="filtro1">Destination <input type="search" name="destination" placeholder="Where are you going?"></label>
+                        <label class="filtro2">Check in <input type="date" name="check-in"></label>
+                        <label class="filtro2">Check out <input type="date" name="check-out"></label>
+                        <label class="filtro2">Guests <select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+                        <button class="btnSearch" type="submit">Search</button>
+                    </form>
                 </div>
                 <div class="notificacion">
                     <p><span aria-hidden="true">⚠</span>Check the latest COVID-19 restrictions before you travel. <a href="#">Learn more</a></p>
@@ -73,94 +62,25 @@
                 <div>
                     <p>Plan and book our perfect trip with expert advice, travel tips, destination information and  inspiration from us</p>
                 </div>
-                <div class="fotosSect2">
-                    <div class="cardsect2">
-                        <img class="imgsect2" src="./imagenes/australia.jpg" alt="">
-                        <div>
-                            <h3>Australia</h3>
-                            <p>2246 properties</p>
-                        </div>
-                    </div>
-                    <div class="cardsect2">
-                        <img class="imgsect2" src="./imagenes/japan.jpg" alt="">
-                        <div>
-                            <h3>Japan</h3>
-                            <p>1278 properties</p>
-                        </div>
-                    </div> 
-                    <div class="cardsect2">
-                        <img class="imgsect2" src="./imagenes/new-zealand.jpg" alt="">
-                        <div>
-                            <h3>New Zealand</h3>
-                            <p>480 properties</p>
-                        </div>
-                    </div> 
-                    <div class="cardsect2">
-                        <img class="imgsect2" src="./imagenes/greece.jpg" alt="">
-                        <div>
-                            <h3>Greece</h3>
-                            <p>320 properties</p>
-                        </div>
-                    </div>      
-                </div>
+                <div class="fotosSect2" id="destinations" aria-live="polite"></div>
             </section>
             <section class="seccion3">
                 <div class="h2sect3">
                     <h2>Get inspiration for your next trip</h2>
                 </div>
-                <div class="cardsect3">
-                    <div class="card1">
-                        <div class="textoCard">
-                            <h3>Sydeny’s 10 most fashionable 5 star hotels</h3>
-                            <p>Browse the fastest growing tourism sector in the heart of Australia tourism capital ....</p>
-                        </div>
-                    </div>
-                    <div class="card2">
-                        <div class="textoCard">
-                            <h3>Top cities for Vegan Travellers</h3>
-                            <p>Top sites where you do not have to worry about being a vegan. Our tourist guide is here...</p>
-                        </div>
-                    </div>
-                    <div class="card3">
-                        <div class="textoCard">
-                            <h3>World’s top destinations during and post covid timeline</h3>
-                            <p>Pandemic is still intact and will be here for a longer time. Here’s where your next destination...</p>
-                        </div>
-                    </div>
-                </div>
+                <div class="cardsect3" id="offers" aria-live="polite"></div>
             </section>
             <section class="seccion4">
                 <div class="h2sect4">
                     <h2>Popular hotels</h2>
                 </div>
-                <div class="cardsect4">
-                    <div>
-                        <img class="imgsect4" src="./imagenes/lakeside.jpg" alt="">
-                        <h3>Lakeside Motel Warefront</h3>
-                        <p>2246 properties</p>
-                    </div> 
-                    <div>
-                        <img class="imgsect4" src="./imagenes/relax.jpg" alt="">
-                        <h3>Recce Graham resort</h3>
-                        <p>1278 properties</p>
-                    </div>
-                    <div>
-                        <img class="imgsect4" src="./imagenes/fireside.jpg" alt="">
-                        <h3>Fireside Dinners</h3>
-                        <p>480 properties</p>
-                    </div>
-                    <div>
-                        <img class="imgsect4" src="./imagenes/beach.jpg" alt="">
-                        <h3>Oculous Inn Stay</h3>
-                        <p>320 properties</p>
-                    </div>
-                </div>
+                <div class="cardsect4" id="popular-hotels" aria-live="polite"></div>
             </section>
             <section class="seccion5">
                 <div class="imgsect5">
                     <div class="textoSect5">
                         <h2 class="h2sect5">Download the mobile application for bonus coupons and travel codes</h2>
-                        <div class="btnLogin">Download movile app</div>
+                        <p>Mobile app preview</p>
                         <img class="imgmovil" src="./imagenes/app.png" alt="">
                     </div>
                 </div>
@@ -174,7 +94,7 @@
         </div>
         
     </main>
-    <footer>
+    <footer id="about">
         
         <div class="footer">
             <div class="fot">
@@ -233,5 +153,6 @@
         </div>
     </section>
 </div>
+<script type="module" src="js/home.js"></script>
 </body>
 </html>

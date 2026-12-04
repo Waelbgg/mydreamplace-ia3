@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lakeside-motel-warefront",
+    "name": "Lakeside Motel Warefront",
+    "image": "imagenes/lakeside.jpg",
+    "nightlyPrice": 130
+  },
+  {
+    "id": "relax-resort-kyoto",
+    "name": "Relax Resort",
+    "image": "imagenes/relax.jpg",
+    "nightlyPrice": 180
+  },
+  {
+    "id": "fireside-hotel-queenstown",
+    "name": "Fireside Hotel",
+    "image": "imagenes/fireside.jpg",
+    "nightlyPrice": 155
+  },
+  {
+    "id": "beachfront-hotel-santorini",
+    "name": "Beachfront Hotel",
+    "image": "imagenes/beach.jpg",
+    "nightlyPrice": 205
+  }
+]
